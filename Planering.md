@@ -1,7 +1,7 @@
 # Planering
 
 ## Kundbeskrivning
-Kunderna är svenska grundskolor från årskurs 1-9 och är antingen om det har en hemsida och vill ha en ny och förbättrad hemsida eller om de inte har någon hemsida alls.
+Kunden är en svensk grundskola från årskurs 1-9 och är antingen om det har en hemsida och vill ha en ny och förbättrad hemsida eller om de inte har någon hemsida alls.
 
 ## Målgrupp, Personas, Scenarion
 
@@ -26,5 +26,9 @@ Ifall eleven eller en förälder vill få reda på vad som kommer att vara på m
 ##### Scenario 3
 
 Om du som förälder vill få reda på när ditt barn slutar skolan, när ditt barn har studiedagar, när ditt barn har olika lov eller slutar skolan är det bara att besöka hemsidan.
+
+##### Scenario 4
+
+Om en familj ska på semester under sportlovet men inte vet när sportlovet startar och slutar kan de besöka hemsidan som hjälpmedel till detta.
 
  
